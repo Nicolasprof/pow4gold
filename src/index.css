@@ -1,0 +1,10 @@
+/* Minimal global stylesheet. This file is imported by main.tsx and sets
+   baseline sizing on the html and body so that the canvas fills the
+   viewport. Tailwind classes are loaded via CDN in index.html, so
+   additional styles can be applied via className on elements. */
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
